@@ -1,0 +1,43 @@
+PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+
+Warning: Module "openssl" is already loaded in Unknown on line 0
+
+Warning: Module "openssl" is already loaded in Unknown on line 0
+PHP Warning:  Module "openssl" is already loaded in Unknown on line 0
+
+   PASS  Tests\Feature\SinarMartTest
+  ✓ login pemilik berhasil dan diarahkan ke dashboard                                                            2.16s  
+  ✓ login dengan password salah ditolak                                                                          0.17s  
+  ✓ kasir tidak bisa mengakses area pemilik                                                                      0.21s  
+  ✓ admin gudang dapat mengelola data pemasok                                                                    0.27s  
+  ✓ pagination data barang menggunakan tampilan bootstrap                                                        0.20s  
+  ✓ dashboard semua peran dapat dibuka                                                                           0.26s  
+  ✓ laporan pemilik menampilkan laba kotor per barang sesuai rentang tanggal                                     0.21s  
+  ✓ pos menampilkan qr code untuk pembayaran qris                                                                0.24s  
+  ✓ akun demo pemasok dapat login dan diarahkan ke portal                                                        0.21s  
+  ✓ pemasok hanya melihat pesanan miliknya dan tidak dapat mengonfirmasi pesanan lain                            0.32s  
+  ✓ siklus pesanan restok tidak mengubah stok otomatis                                                           0.27s  
+  ✓ pemilik dapat membuat akun non pemasok tanpa data pemasok                                                    0.24s  
+  ✓ diskon lima persen hanya untuk belanja di atas seratus ribu                                                  0.23s  
+  ✓ transaksi studi kasus menghasilkan total dan kembalian sesuai struk                                          0.27s  
+  ✓ pembayaran tunai kurang ditolak dan stok tidak berubah                                                       0.22s  
+  ✓ transaksi ditolak bila kasir tidak punya shift aktif                                                         0.17s  
+  ✓ nomor transaksi berurutan per hari                                                                           0.19s  
+  ✓ penerimaan menunggu belum menambah stok dan persetujuan hanya menambah barang baik                           0.25s  
+  ✓ pemilik dapat menandai pembayaran penerimaan utang menjadi lunas                                             0.24s  
+  ✓ hanya pemilik dapat menandai pembayaran penerimaan lunas                                                     0.24s  
+  ✓ retur lebih dari dua hari ditolak                                                                            0.14s  
+  ✓ retur barang layak jual menambah stok setelah disetujui pemilik                                              0.21s  
+  ✓ daftar persetujuan retur menampilkan tombol setuju dan tolak                                                 0.25s  
+  ✓ retur barang tidak layak jual tidak menambah stok                                                            0.29s  
+  ✓ kode barang harus unik                                                                                       0.17s  
+  ✓ harga jual di bawah harga beli ditolak untuk admin gudang                                                    0.23s  
+  ✓ satu kasir hanya boleh memiliki satu shift aktif                                                             0.17s  
+  ✓ transaksi tidak bisa memakai shift yang sudah tertutup                                                       0.19s  
+  ✓ transaksi lunas tidak dapat diubah                                                                           0.23s  
+  ✓ pemilik dapat menandai transaksi diduga duplikat                                                             0.28s  
+  ✓ alasan penandaan wajib dan tidak menyimpan jika kosong                                                       0.24s  
+  ✓ hanya pemilik dapat menandai transaksi dan transaksi harus terdeteksi                                        0.26s  
+
+  Tests:    32 passed (239 assertions)
+  Duration: 9.42s
